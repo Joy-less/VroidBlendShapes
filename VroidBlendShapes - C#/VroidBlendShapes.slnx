@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="../LICENSE.md" />
+    <File Path="../README.md" />
+  </Folder>
+  <Folder Name="/Solution Items/VroidBlendShapes - GDScript/">
+    <File Path="../VroidBlendShapes - GDScript/addons/VroidBlendShapes/VroidBlendShapes.gd" />
+  </Folder>
+  <Project Path="VroidBlendShapes/VroidBlendShapes.csproj" />
+</Solution>
